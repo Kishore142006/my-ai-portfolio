@@ -1,2 +1,2 @@
-#Name:kishore kumar.r
-#Department:MECH
+# Name:kishore kumar
+# Department : MECH
