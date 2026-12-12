@@ -1,1 +1,2 @@
-# my-ai-portfolio
+#Name:kishore kumar.r
+#Department:MECH
