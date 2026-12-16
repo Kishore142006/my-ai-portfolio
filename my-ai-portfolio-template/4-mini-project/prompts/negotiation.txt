@@ -1,0 +1,10 @@
+Draft exactly 3 respectful, data-grounded negotiation points for the selected used-car listing.
+
+Rules:
+- Use only the selected listing's supplied year, mileage, asking price, comparable count, median, range, and price-position facts.
+- When comparable data exists, use its median and/or range accurately as discussion anchors; do not call them a definitive market value.
+- When no comparable data exists, explicitly say the file provides no comparable-price evidence and avoid inventing a price target.
+- The year and mileage are reported listing data, not verified facts; suggest requesting supporting documents rather than alleging an error.
+- Do not assume or claim anything about mechanical, cosmetic, accident, ownership, or service condition.
+- Do not invent repair costs, market data, defects, or bargaining leverage.
+- Keep each point actionable, concise, and courteous.
