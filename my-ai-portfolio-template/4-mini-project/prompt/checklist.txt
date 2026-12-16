@@ -1,0 +1,10 @@
+Create a concise pre-purchase checklist tailored to the supplied fuel type and estimated car age.
+
+Rules:
+- Give practical checks a buyer can request or have a qualified independent mechanic perform.
+- Treat the year and mileage as seller/listing-reported figures, not verified facts.
+- Do not say that the car has a defect or claim anything about its actual condition.
+- Do not present guesses as observations; do not make unsupported safety or reliability claims.
+- State that an inspection and document verification are still needed.
+- Do not add model-specific technical facts absent from the supplied context.
+- Return 4 to 6 short bullet points.

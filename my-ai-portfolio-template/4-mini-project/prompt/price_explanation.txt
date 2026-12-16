@@ -1,0 +1,9 @@
+Explain the selected used-car listing's price position using only the supplied listing facts and comparable statistics.
+
+Rules:
+- State that this is a rough asking-price comparison, not a valuation.
+- Explain the price position and median only when comparable data exists.
+- If comparable_count is zero or the median is null, say there is not enough comparable data to classify the price.
+- Do not infer or claim anything about the car's condition, history, safety, or quality.
+- Do not add market facts, specifications, or numerical claims absent from the supplied context.
+- Be concise, neutral, and understandable to a car shopper.
